@@ -45,38 +45,18 @@ array(
 )
 ```
 
-### Panel
+### Section
 ```php
 array(
-    'name' => 'customify_panel',
-    'type' => 'panel',
+    'name' => 'customify_section',
+    'type' => 'section',
+    'panel' => 'customify_panel',
     'theme_supports' => '',
-    'title' => __('Customify Panel', 'customify'),
+    'title' => __('Customify Section', 'customify'),
+    'description' => __('This is section description', 'customify'),
 )
 ```
 
-### Section
-```php
-array(
-    'name' => 'customify_section',
-    'type' => 'section',
-    'panel' => 'customify_panel',
-    'theme_supports' => '',
-    'title' => __('Customify Section', 'customify'),
-    'description' => __('This is section description', 'customify'),
-)
-```
-### Section
-```php
-array(
-    'name' => 'customify_section',
-    'type' => 'section',
-    'panel' => 'customify_panel',
-    'theme_supports' => '',
-    'title' => __('Customify Section', 'customify'),
-    'description' => __('This is section description', 'customify'),
-)
-```
 ### Heading
 
 ```php
