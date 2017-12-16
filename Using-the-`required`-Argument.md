@@ -23,13 +23,13 @@ follows:
 
 Keys         | Comparison Operation
 ------------ | -------------
-===          | $a === $ab
->            | $a > $b
-<            | $a < $b
-!=           | $a != $b
-empty        | True whenever value is empty or not set or is false
-not_empty    | True whenever value not empty
-=            | $a == $ab
+`===`          | $a === $ab
+`>`           | $a > $b
+`<`            | $a < $b
+`!= `          | $a != $b
+`empty`        | True whenever value is empty or not set or is false
+`not_empty`    | True whenever value not empty
+`= `           | $a == $ab
 
 
 
