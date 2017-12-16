@@ -38,6 +38,67 @@ array(
     'description' => __('This is description', 'customify'),
 )
 ```
+### Checkbox
+
+```php
+array(
+    'name' => 'checkbox',
+    'type' => 'checkbox',
+    'label' => __('Checkbox', 'customify'),
+    'section' => 'customify_section',
+    'description' => __('This is description', 'customify'),
+    'setting_type' => 'checkbox',
+    'checkbox_label' => __('This is checkbox label', 'customify'),
+),
+```
+### Radio
+
+```php
+array(
+    'name' => 'radio',
+    'type' => 'radio',
+    'default' => '2',
+    'section' => 'customify_section',
+    'title' => __('Radio', 'customify'),
+    'description' => __('This is description', 'customify'),
+    'choices' => array(
+        '1' => __('One', 'customify'),
+        '2' => __('Two', 'customify'),
+        '3' => __('Three', 'customify'),
+    )
+)
+```
+
+### Color Picker
+
+```php
+array(
+    'name' => 'color',
+    'type' => 'color',
+    'default' => '#f5f5f5',
+    'transport' => 'postMessage', // or refresh
+    'section' => 'customify_section',
+    'title' => __('Color', 'customify'),
+    'description' => __('This is description', 'customify'),
+    'selector' => 'h4',
+    'css_format' => 'color: {{value}}'
+)
+```
+
+### Text Align
+
+```php
+array(
+    'name' => 'text_align',
+    'type' => 'text_align',
+    'default' => 'left', // Can be left, right, center, justify
+    'transport' => 'postMessage', // or refresh
+    'section' => 'customify_section',
+    'title' => __('Text Align', 'customify'),
+),
+```
+
+
 ### CSS Ruler
 ```php
 array(
