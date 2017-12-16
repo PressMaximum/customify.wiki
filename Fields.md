@@ -9,8 +9,35 @@
 * `description`: Description of field.
 * `selector`: Optional. CSS Selector, use for selective refresh.
 * `css_format`: Optional. Use for style live view.
+* `render_callback`: Optional. Function/Class name to render content.
 * `required`: Optional. Fields may be linked/required/folded according to a/multiple parent value(s).
+* `transport`: Optional. This can be either 'refresh' (default) or 'postMessage'. Only set this to 'postMessage' if you are writing custom Javascript to control the Theme Customizer's live preview.
 
+### Text
+
+```php
+array(
+    'name' => 'text',
+    'type' => 'text',
+    'transport' => 'postMessage', // or refresh
+    'section' => 'customify_section',
+    'title' => __('Text Field', 'customify'),
+    'description' => __('This is description', 'customify'),
+)
+```
+
+### TextArea
+
+```php
+array(
+    'name' => 'text',
+    'type' => 'textarea',
+    'transport' => 'postMessage', // or refresh
+    'section' => 'customify_section',
+    'title' => __('TextArea Field', 'customify'),
+    'description' => __('This is description', 'customify'),
+)
+```
 
 ### Slider
 
