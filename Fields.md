@@ -14,6 +14,24 @@
 * `required`: Optional. Fields may be linked/required/folded according to a/multiple parent value(s).
 * `transport`: Optional. This can be either 'refresh' (default) or 'postMessage'. Only set this to 'postMessage' if you are writing custom Javascript to control the Theme Customizer's live preview.
 
+### Available Fields
+* Text
+* Textarea
+* Radio
+* Checkbox
+* Radio Group
+* Image Select
+* Color Picker
+* Icon Picker
+* Text Align
+* Text Align No Justify
+* CSS Ruler
+* Slider
+* Group
+* Repeater
+* Typography
+* background
+
 ### Text
 
 ```php
@@ -53,22 +71,6 @@ array(
 ),
 ```
 ### Radio
-
-```php
-array(
-    'name' => 'radio',
-    'type' => 'radio',
-    'default' => '2',
-    'section' => 'customify_section',
-    'title' => __('Radio', 'customify'),
-    'description' => __('This is description', 'customify'),
-    'choices' => array(
-        '1' => __('One', 'customify'),
-        '2' => __('Two', 'customify'),
-        '3' => __('Three', 'customify'),
-    )
-)
-```
 
 ```php
 array(
@@ -344,6 +346,155 @@ array(
             'label' => __('Textarea', 'customify'),
             'required' => array('select', '==', '2')
         ),
+    )
+)
+```
+
+### Typography
+```php
+array(
+    'name' => 'typography',
+    'type' => 'group',
+    'section' => 'customify_section',
+    'title' => __('Typography', 'customify'),
+    'description' => __('This is description', 'customify'),
+    'field_class' => 'customify-typography-control',
+    'selector' => '#page',
+    'css_format' => 'typography',
+    'default' => array(),
+    'fields' => array(
+
+        array(
+            'name' => 'font',
+            'type' => 'font',
+            'label' => __('Font', 'customify'),
+        ),
+
+        array(
+            'name' => 'text-align',
+            'type' => 'font_style',
+            'label' => __('Font Style', 'customify'),
+        ),
+
+        array(
+            'name' => 'font_style',
+            'type' => 'text_align',
+            'label' => __('Text align', 'customify'),
+        ),
+
+        array(
+            'name' => 'font_size',
+            'type' => 'slider',
+            'label' => __('Font Size', 'customify'),
+            'device_settings' => true,
+        ),
+
+        array(
+            'name' => 'line_height',
+            'type' => 'slider',
+            'label' => __('Line Height', 'customify'),
+            'device_settings' => true,
+        ),
+
+        array(
+            'name' => 'letter_spacing',
+            'type' => 'slider',
+            'label' => __('Letter Spacing', 'customify'),
+            'min' => -10,
+            'max' => 10,
+        ),
+
+        array(
+            'name' => 'color',
+            'type' => 'color',
+            'label' => __('Color', 'customify'),
+        ),
+
+    )
+)
+```
+
+### Background
+```php
+array(
+    'name' => 'background',
+    'type' => 'group',
+    'section' => 'customify_section',
+    'title' => __('Background', 'customify'),
+    'description' => __('This is description', 'customify'),
+    'live_title_field' => 'title',
+    'field_class' => 'customify-background-control',
+    'selector' => '#page',
+    'css_format' => 'background',
+    'device_settings' => true,
+    'default' => array(),
+    'fields' => array(
+        array(
+            'name' => 'color',
+            'type' => 'color',
+            'label' => __('Color', 'customify'),
+            'device_settings' => true,
+        ),
+        array(
+            'name' => 'image',
+            'type' => 'image',
+            'label' => __('Image', 'customify'),
+        ),
+        array(
+            'name' => 'cover',
+            'type' => 'checkbox',
+            'required' => array('image', 'not_empty', ''),
+            'label' => __('Background cover', 'customify'),
+            'checkbox_label' => __('Background cover', 'customify'),
+        ),
+        array(
+            'name' => 'position',
+            'type' => 'select',
+            'label' => __('Background Position', 'customify'),
+            'required' => array('image', 'not_empty', ''),
+            'choices' => array(
+                'default' => __('Position', 'customify'),
+                'center' => __('Center', 'customify'),
+                'top_left' => __('Top Left', 'customify'),
+                'top_right' => __('Top Right', 'customify'),
+                'top_center' => __('Top Center', 'customify'),
+                'bottom_left' => __('Bottom Left', 'customify'),
+                'bottom_center' => __('Bottom Center', 'customify'),
+                'bottom_right' => __('Bottom Right', 'customify'),
+            ),
+        ),
+
+        array(
+            'name' => 'repeat',
+            'type' => 'select',
+            'label' => __('Background Repeat', 'customify'),
+            'required' => array(
+                array('image', 'not_empty', ''),
+                // array('style', '!=', 'cover' ),
+            ),
+            'choices' => array(
+                'default' => __('Repeat', 'customify'),
+                'no-repeat' => __('No-repeat', 'customify'),
+                'repeat-x' => __('Repeat Horizontal', 'customify'),
+                'repeat-y' => __('Repeat Vertical', 'customify'),
+            ),
+        ),
+
+        array(
+            'name' => 'attachment',
+            'type' => 'select',
+            'label' => __('Background Attachment', 'customify'),
+            'required' => array(
+                array('image', 'not_empty', ''),
+                array('cover', '!=', '1'),
+            ),
+            'choices' => array(
+                'default' => __('Attachment', 'customify'),
+                'scroll' => __('Scroll', 'customify'),
+                'fixed' => __('Fixed', 'customify')
+            ),
+        ),
+
     )
 )
 ```
