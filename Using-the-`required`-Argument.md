@@ -4,7 +4,7 @@ Fields may be linked/required/folded according to a/multiple parent value(s). Th
 'required' => array('layout','=','1')
 ```
 
-* The first value of the array is the field ID in which to link the field to.
+* The first value of the array is the field `name` in which to link the field to.
 * The second value is the operation to perform.
 * The third value is the value to compare against.
 * The fourth value is the device to compare against (optional).
