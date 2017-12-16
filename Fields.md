@@ -38,6 +38,42 @@ array(
     'description' => __('This is description', 'customify'),
 )
 ```
+### CSS Ruler
+```php
+array(
+    'name' => 'css_ruler',
+    'device_settings' => true,
+    'type' => 'css_ruler',
+    'default' => null,
+    'transport' => 'postMessage', // or refresh
+    'section' => 'customify_section',
+    'theme_supports' => '',
+    'title' => __('CSS Ruler', 'customify'),
+    'description' => __('This is description', 'customify'),
+    'selector' => 'h4',
+    'css_format' => array(
+        'top' => 'padding-top: {{value}}',
+        'right' => 'padding-right: {{value}}',
+        'bottom' => 'padding-bottom: {{value}}',
+        'left' => 'padding-left: {{value}}',
+    )
+)
+```
+
+### Icon Picker
+
+```php
+array(
+    'name' => 'icon',
+    'type' => 'icon',
+    'device_settings' => false,
+    'default' => '',
+    'section' => 'customify_section',
+    'title' => __('Icon', 'customify'),
+    'description' => __('This is description', 'customify'),
+)
+```
+
 
 ### Slider
 
