@@ -15,6 +15,9 @@
 * `transport`: Optional. This can be either 'refresh' (default) or 'postMessage'. Only set this to 'postMessage' if you are writing custom Javascript to control the Theme Customizer's live preview.
 
 ### Available Fields
+* [Panel](https://github.com/FameThemes/customify/wiki/Fields#panel)
+* [Section](https://github.com/FameThemes/customify/wiki/Fields#section)
+* [Heading](https://github.com/FameThemes/customify/wiki/Fields#heading)
 * [Text](https://github.com/FameThemes/customify/wiki/Fields#text)
 * [Textarea](https://github.com/FameThemes/customify/wiki/Fields#textarea)
 * [Radio](https://github.com/FameThemes/customify/wiki/Fields#radio)
@@ -31,6 +34,59 @@
 * [Repeater](https://github.com/FameThemes/customify/wiki/Fields#repeater)
 * [Typography](https://github.com/FameThemes/customify/wiki/Fields#typography)
 * [Background](https://github.com/FameThemes/customify/wiki/Fields#background)
+
+### Panel
+```php
+array(
+    'name' => 'customify_panel',
+    'type' => 'panel',
+    'theme_supports' => '',
+    'title' => __('Customify Panel', 'customify'),
+)
+```
+
+### Panel
+```php
+array(
+    'name' => 'customify_panel',
+    'type' => 'panel',
+    'theme_supports' => '',
+    'title' => __('Customify Panel', 'customify'),
+)
+```
+
+### Section
+```php
+array(
+    'name' => 'customify_section',
+    'type' => 'section',
+    'panel' => 'customify_panel',
+    'theme_supports' => '',
+    'title' => __('Customify Section', 'customify'),
+    'description' => __('This is section description', 'customify'),
+)
+```
+### Section
+```php
+array(
+    'name' => 'customify_section',
+    'type' => 'section',
+    'panel' => 'customify_panel',
+    'theme_supports' => '',
+    'title' => __('Customify Section', 'customify'),
+    'description' => __('This is section description', 'customify'),
+)
+```
+### Heading
+
+```php
+array(
+    'name' => 'heading_name',
+    'type' => 'heading',
+    'section' => 'customize_section',
+    'title' => __( 'Heading title', 'customify' ),
+)
+```
 
 ### Text
 
