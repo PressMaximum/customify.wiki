@@ -15,22 +15,22 @@
 * `transport`: Optional. This can be either 'refresh' (default) or 'postMessage'. Only set this to 'postMessage' if you are writing custom Javascript to control the Theme Customizer's live preview.
 
 ### Available Fields
-* Text
-* Textarea
-* Radio
-* Checkbox
-* Radio Group
-* Image Select
-* Color Picker
-* Icon Picker
-* Text Align
-* Text Align No Justify
-* CSS Ruler
-* Slider
-* Group
-* Repeater
-* Typography
-* background
+* [Text](https://github.com/FameThemes/customify/wiki/Fields#text)
+* [Textarea](https://github.com/FameThemes/customify/wiki/Fields#textarea)
+* [Radio](https://github.com/FameThemes/customify/wiki/Fields#radio)
+* [Checkbox](https://github.com/FameThemes/customify/wiki/Fields#checkbox)
+* [Radio Group](https://github.com/FameThemes/customify/wiki/Fields#radio-group)
+* [Image Select](https://github.com/FameThemes/customify/wiki/Fields#image-select)
+* [Color Picker](https://github.com/FameThemes/customify/wiki/Fields#color-picker)
+* [Icon Picker](https://github.com/FameThemes/customify/wiki/Fields#icon-picker)
+* [Text Align](https://github.com/FameThemes/customify/wiki/Fields#text-align)
+* [Text Align No Justify](https://github.com/FameThemes/customify/wiki/Fields#text-align-no-justify)
+* [CSS Ruler](https://github.com/FameThemes/customify/wiki/Fields#css-ruler)
+* [Slider](https://github.com/FameThemes/customify/wiki/Fields#slider)
+* [Group](https://github.com/FameThemes/customify/wiki/Fields#group)
+* [Repeater](https://github.com/FameThemes/customify/wiki/Fields#repeater)
+* [Typography](https://github.com/FameThemes/customify/wiki/Fields#typography)
+* [Background](https://github.com/FameThemes/customify/wiki/Fields#background)
 
 ### Text
 
