@@ -1,6 +1,6 @@
 ### Common Parameters
 * `name`: Field name.
-* `type`: Field Type.
+* `type`: Field Type. [Available Fields](https://github.com/FameThemes/customify/wiki/Fields#available-fields)
 * `device_settings`: Optional. Show settings for each devices.
 * `default`: Optional. Default value.
 * `priority`: Optional. Field priority.
