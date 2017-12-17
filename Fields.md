@@ -1,11 +1,11 @@
 ### Common Parameters
-* `name`: Field name.
-* `type`: Field Type. [Available Fields](https://github.com/FameThemes/customify/wiki/Fields#available-fields)
+* `name`: Required. Field name.
+* `type`: Required. Field Type. [Available Fields](https://github.com/FameThemes/customify/wiki/Fields#available-fields)
 * `device_settings`: Optional. Show settings for each devices.
 * `default`: Optional. Default value.
 * `priority`: Optional. Field priority.
 * `theme_supports`: Optional. This can be used to hide a setting if the theme lacks support for a specific feature (using add_theme_support). [More Details](https://codex.wordpress.org/Class_Reference/WP_Customize_Manager/add_setting)
-* `section`: Customize section, Any readily available or user defined section. [More details](https://codex.wordpress.org/Class_Reference/WP_Customize_Manager/add_control) 
+* `section`: Required. Customize section, Any readily available or user defined section. [More details](https://codex.wordpress.org/Class_Reference/WP_Customize_Manager/add_control) 
 * `title`: Title of field.
 * `description`: Description of field.
 * `selector`: Optional. CSS Selector, use for selective refresh.
