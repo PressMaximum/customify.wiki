@@ -245,6 +245,16 @@ array(
 )
 ```
 
+To disable fields add more key `fields_disabled`, `fields_disabled` must be an array with keys, key is the field that you want to disable, value is the placeholder text. Example:
+```php
+'fields_disabled' => array(
+    'left' => '', // Custom text  default: Auto
+    'right' => '',
+)
+```
+
+
+
 ### Icon Picker
 
 ```php
