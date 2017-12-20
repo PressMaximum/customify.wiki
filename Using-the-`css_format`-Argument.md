@@ -1,3 +1,5 @@
+**When `css_format` is set you must set `selector`to make it works.**
+
 ### General Fields
 
 By default all field can use `css_format` as a string: 
@@ -33,6 +35,13 @@ Just use `'css_format' => 'typography',` for this field.
 
 ### Background 
 Just use `'css_format' => 'background',` for this field.
+
+### HTML Class
+_This type use for live view only. If you want to add class outside of WP customizer to HTML element you must add it by PHP code_
+
+Just use `'css_format' => 'html_class',` for this field.
+
+NOTE: if  `device_settings` is `true` the class name will be `{device}--{value}`, example: `desktop--className`
 
 
 
