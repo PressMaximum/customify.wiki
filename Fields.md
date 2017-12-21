@@ -37,6 +37,7 @@ Parameter    | Description
 * [Repeater](https://github.com/FameThemes/customify/wiki/Fields#repeater)
 * [Typography](https://github.com/FameThemes/customify/wiki/Fields#typography)
 * [Background](https://github.com/FameThemes/customify/wiki/Fields#background)
+* Custom HTML `custom_html`
 
 ### Panel
 ```php
