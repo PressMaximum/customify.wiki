@@ -464,6 +464,8 @@ array(
 )
 ```
 
+NOTE: `css_format` as `typography` do not support `'device_settings' => true` however you can set device_settings for each field inside.
+
 ### Background
 ```php
 array(
