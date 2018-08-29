@@ -1,4 +1,4 @@
-Hook:
+Code:
 ```php
 add_action( 'customify/metabox/init','customify_your_custom_metabox_fields');
 
@@ -18,3 +18,12 @@ function customify_your_custom_metabox_fields( $metabox ){
 }
 
 ```
+
+Current support field types (v0.2.2):
+* `text`
+* `textarea`
+* `select`
+* `checkbox`
+* `multiple_checkbox`
+* `image`
+* `html`
