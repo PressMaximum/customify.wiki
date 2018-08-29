@@ -19,6 +19,26 @@ function customify_your_custom_metabox_fields( $metabox ){
 
 ```
 
+Add field args:
+```php
+$args = array(
+	'title' => '', // Field Type
+	'label' => '', // Alias of title
+	'type' => 'text', // Field type
+	'tab' => 'text', // Tab id
+	'name' => '', // Input name
+	'description' => '', // Field description
+	'desc' => '', // Alias of description
+	'content' => '', // For html content
+	'default' => null, // Default value
+	'show_default' => false, // Show default for select type only
+	'default_label' => false, // Show default label for select type only
+	'placeholder' => '', // Input Place holder for text , textarea
+	'choices' => array(), // For field type multiple_checkbox and select\\\\
+	'options' => array() // Alias of choices
+);
+```
+
 Current support field types (v0.2.2):
 * `text`
 * `textarea`
